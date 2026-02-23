@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    gap: 233px;
+    padding: 21.84px 0;
+}
+
+.list ul{
+    list-style-type:none
+}
+
+.list ul{
+    display: flex;
+    gap: 60px;
+}
+h2{
+    text-decoration: none;
+    text-decoration-color: red;
+    text-decoration-thickness: 5px;
+    text-decoration: offset 10px;
+
+}
+
+a{
+    text-decoration: none;
+}
+.icons ul{
+    display: flex;
+    gap: 20px;
+}
